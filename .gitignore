@@ -21,6 +21,9 @@ build/
 *.log
 whatsapp_sender.log*
 
+# pywhatkit local DB
+PyWhatKit_DB.txt
+
 # OS / IDE
 .DS_Store
 .idea/
