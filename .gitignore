@@ -12,6 +12,7 @@ build/
 # Secrets and local config
 .env
 .env.*
+!.env.example
 
 # WhatsApp / Chrome session (contains login state)
 .chrome_whatsapp_profile/
