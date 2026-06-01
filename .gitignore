@@ -1,0 +1,31 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Secrets and local config
+.env
+.env.*
+
+# WhatsApp / Chrome session (contains login state)
+.chrome_whatsapp_profile/
+
+# Logs
+*.log
+whatsapp_sender.log*
+
+# OS / IDE
+.DS_Store
+.idea/
+.vscode/
+*.swp
+.cursor/
+
+# Selenium / drivers (cached by webdriver-manager in user home; ignore if local)
+.wdm/
